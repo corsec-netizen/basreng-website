@@ -32,7 +32,9 @@
   "@type": "LocalBusiness",
   "@id": "https://basrengibuhjdian.com/#toko",
   "name": "Basreng Ibu Hj. Dian Ciwidey",
-  "description": "Basreng rumahan rasa Original Daun Jeruk, Pedas Daun Jeruk, dan Pedas Kencur dari Ciwidey.",
+  "alternateName": ["Basreng Ibu Hj. Dian", "Basreng Ibu Haji Dian", "Ibu Hj. Dian Ciwidey"],
+  "description": "Basreng (bakso goreng) kering bentuk stik dan chips dari Ciwidey, Kabupaten Bandung, buatan Sari Kurnia Snack dan dijual sejak 2010. Empat rasa: Pedas Daun Jeruk, Original Daun Jeruk, Pedas Kencur, dan Original Kencur.",
+  "knowsAbout": ["basreng", "basreng kencur", "basreng daun jeruk", "oleh-oleh khas Ciwidey"],
   "url": "https://basrengibuhjdian.com/",
   "image": "https://basrengibuhjdian.com/og.jpg",
   "logo": "https://basrengibuhjdian.com/icon-512.png",
@@ -40,13 +42,16 @@
   "areaServed": "ID",
   "sameAs": ["https://www.instagram.com/basrengibuhjdian/", "https://shopee.co.id/ibuhj.dianciwidey", "https://www.tiktok.com/@ibuhjdianciwidey", "https://www.tokopedia.com/ibu-hj-dian-ciwidey", "https://www.tokopedia.com/ibuhjdianciwidey", "https://www.facebook.com/ibuhjdian"],
   "telephone": "+628112342234",
-  "priceRange": "Rp7.500 – Rp32.500",
+  "priceRange": "Rp7.500 – Rp149.000",
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:00", "closes": "17:00"}],
   "address": {"@type": "PostalAddress", "streetAddress": "Kp Ciaul No 35, Cisondari", "addressLocality": "Pasirjambu, Kabupaten Bandung", "postalCode": "40972", "addressRegion": "Jawa Barat", "addressCountry": "ID"},
   "makesOffer": [
     {"@type": "Offer", "name": "Basreng 50 g", "price": "7500", "priceCurrency": "IDR"},
     {"@type": "Offer", "name": "Basreng 100 g", "price": "15000", "priceCurrency": "IDR"},
-    {"@type": "Offer", "name": "Basreng 250 g", "price": "32500", "priceCurrency": "IDR"}
+    {"@type": "Offer", "name": "Basreng 250 g", "price": "32500", "priceCurrency": "IDR"},
+    {"@type": "Offer", "name": "Basreng 500 g", "price": "54000", "priceCurrency": "IDR"},
+    {"@type": "Offer", "name": "Basreng 1 kg", "price": "79000", "priceCurrency": "IDR"},
+    {"@type": "Offer", "name": "Basreng bal 2 kg", "price": "149000", "priceCurrency": "IDR"}
   ]
 }
 </script>
@@ -93,6 +98,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Original Daun Jeruk. Gurih dan wangi daun jeruk, rasanya nggak pedas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Berapa lama masa simpan basrengnya?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Masa simpannya 6 bulan."
    }
   },
   {
@@ -365,6 +378,10 @@ p{margin:0 0 1em}
 /* ---------- FAQ ---------- */
 .faq{--atas:#FFF1C9;padding:56px 0 90px;background:linear-gradient(#FFF1C9,var(--krem) 30%,var(--krem) 65%,#FFE0C7)}
 .faq .judul-pop{color:var(--kunyit)}
+.ringkas{max-width:560px;margin:0 auto 44px;background:#fff;border:var(--garis);border-radius:22px;box-shadow:5px 5px 0 var(--kecap);padding:20px}
+.ringkas h2{font-size:clamp(1.4rem,5vw,1.8rem);margin:0 0 10px;color:var(--cabai)}
+.ringkas ul{padding-left:1.1em;margin:12px 0}.ringkas li{margin:6px 0}
+.ringkas p{margin:0}.ringkas a{color:var(--cabai-tua);font-weight:700}
 .faq .daftar{max-width:560px;margin:0 auto;display:grid;gap:10px}
 .faq details{background:#fff;border:2.5px solid var(--kecap);border-radius:18px;box-shadow:3px 3px 0 var(--kecap);padding:0 16px}
 .faq summary{cursor:pointer;font:600 1.08rem/1.3 var(--display);padding:14px 40px 14px 0;list-style:none;position:relative}
@@ -603,7 +620,7 @@ footer p{margin:0 0 .35em}
       <p>Resepnya nggak jadi dalam semalam. Racikannya sudah dimulai jauh sebelum dijual, lalu dicoba, diubah, dan dicoba lagi selama bertahun-tahun, sampai kencurnya kerasa dan kriuknya pas: tipis, nggak bikin gigi kerja keras.</p>
       <div class="angka">
         <div><b>2010</b><span>mulai dijual di Ciwidey</span></div>
-        <div><b>20+ th</b><span>resep terus diracik</span></div>
+        <div><b>4 rasa</b><span>bentuk stik dan chips</span></div>
       </div>
       <p class="ttd">Kriukna ti Ciwidey, rasana ti hate.</p>
     </div>
@@ -668,6 +685,18 @@ footer p{margin:0 0 .35em}
 <!-- ===================== FAQ ===================== -->
 <section class="faq" aria-labelledby="judul-faq">
   <div class="wrap">
+    <div class="ringkas" id="ringkasan">
+      <h2>Basreng Ibu Hj. Dian Ciwidey itu apa?</h2>
+      <p>Basreng Ibu Hj. Dian Ciwidey adalah basreng (bakso goreng) kering bentuk stik dan chips, buatan Sari Kurnia Snack di Cisondari, Pasirjambu, kawasan Ciwidey, Kabupaten Bandung. Dijual sejak 2010.</p>
+      <ul>
+        <li><b>Rasa:</b> Pedas Daun Jeruk, Original Daun Jeruk, Pedas Kencur, dan Original Kencur (di Shopee).</li>
+        <li><b>Harga:</b> 50 g Rp7.500, 100 g Rp15.000, 250 g Rp32.500, 500 g Rp54.000, 1 kg Rp79.000, bal 2 kg Rp149.000. Sama untuk semua rasa.</li>
+        <li><b>Alamat:</b> Kp Ciaul No 35, Cisondari, Pasirjambu, Kabupaten Bandung 40972. Buka Senin–Sabtu 07.00–17.00.</li>
+        <li><b>Pesan:</b> WhatsApp 0811-2342-234 atau Shopee. Bisa COD untuk alamat yang terjangkau.</li>
+        <li><b>Legalitas:</b> Halal No. 01121090490913, P-IRT No. 2143204012235-20.</li>
+      </ul>
+      <p><a href="/tentang/">Kenalan lebih jauh sama Dapur Ambu</a></p>
+    </div>
     <h2 class="judul-pop judul-sec" id="judul-faq">Yang sering ditanya</h2>
     <div class="daftar">
       <details><summary>Bedanya stik sama chips apa?</summary><p>Rasanya sama, bentuknya beda. Basreng stik itu potongan memanjang, basreng chips itu keping tipis bulat. Tiap rasa ada stik dan chips-nya, pilih yang paling kamu suka.</p></details>
@@ -675,6 +704,7 @@ footer p{margin:0 0 .35em}
       <details><summary>Pedas Kencur sama Pedas Daun Jeruk, bedanya apa?</summary><p>Dua-duanya pedas. Pedas Kencur wangi kencurnya kerasa, Pedas Daun Jeruk wangi daun jeruknya lebih seger. Bingung? Ambil dua-duanya, Geulis.</p></details>
       <details><summary>Mau beli oleh-oleh basreng Ciwidey, di mana?</summary><p>Pesan lewat WhatsApp 0811-2342-234, dikirim dari Ciwidey lewat JNE, J&amp;T, Dakota, Lalamove, atau COD. Bisa juga datang langsung ke Kp Ciaul No 35, Cisondari, Pasirjambu (Senin–Sabtu 07.00–17.00).</p></details>
       <details><summary>Saya nggak kuat pedas, pilih yang mana?</summary><p>Original Daun Jeruk. Gurih dan wangi daun jeruk, rasanya nggak pedas.</p></details>
+      <details><summary>Berapa lama masa simpan basrengnya?</summary><p>Masa simpannya 6 bulan.</p></details>
       <details><summary>Berapa ongkirnya?</summary><p>Tergantung alamat dan kurir yang kamu pilih. Admin akan kirim totalnya di WhatsApp sebelum kamu bayar.</p></details>
       <details><summary>Bisa COD?</summary><p>Bisa. Bilang saja "COD" waktu chat admin, nanti dicek apakah alamatmu terjangkau.</p></details>
       <details><summary>Mau beli banyak buat dijual lagi atau acara?</summary><p>Bisa, chat admin dulu lewat WhatsApp untuk tanya jumlah dan kemasannya.</p></details>
@@ -709,6 +739,7 @@ footer p{margin:0 0 .35em}
       <li><a href="/basreng-pedas-daun-jeruk/">Basreng pedas daun jeruk</a></li>
       <li><a href="/basreng-kencur/">Basreng kencur (cikur)</a></li>
       <li><a href="/oleh-oleh-ciwidey/">Oleh-oleh khas Ciwidey</a></li>
+      <li><a href="/tentang/">Tentang Basreng Ibu Hj. Dian</a></li>
     </ul>
 
     <h3>Legalitas</h3>
